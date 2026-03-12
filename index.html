@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinzfolio — Mark Vincent C. Briagas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#home" class="nav-logo">Vinz<span>folio</span></a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#blog">Writing</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="nav-cta">Let's Talk</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about" class="mob-link">About</a>
+        <a href="#projects" class="mob-link">Projects</a>
+        <a href="#skills" class="mob-link">Skills</a>
+        <a href="#blog" class="mob-link">Writing</a>
+        <a href="#contact" class="mob-link">Contact</a>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <section id="home">
+        <div class="hero-bg">
+            <div class="hero-grid"></div>
+            <div class="hero-orb-1"></div>
+            <div class="hero-orb-2"></div>
+        </div>
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge">Available for new projects</div>
+                <h1 class="hero-name">
+                    Mark Vincent<br /><span class="accent">Briagas</span>
+                </h1>
+                <p class="hero-role">
+                    <span class="typing" id="typingText">Full-Stack Developer</span>
+                </p>
+                <p class="hero-desc">
+                    Building scalable, performant web applications and contributing
+                    to the open-source community. Turning complex problems into
+                    elegant solutions, one commit at a time.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-primary">View Projects</a>
+                    <a href="#contact" class="btn-secondary">Get in Touch</a>
+                </div>
+                <div class="hero-stats">
+                    <div>
+                        <span class="stat-num">N/A</span>
+                        <span class="stat-label mono">Self-taught Practice</span>
+                    </div>
+                    <div>
+                        <span class="stat-num">0</span>
+                        <span class="stat-label mono">No Personal Projects Built atm.</span>
+                    </div>
+                    <div>
+                        <span class="stat-num">3+</span>
+                        <span class="stat-label mono">Project Contribution</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="dot dot-red"></div>
+                        <div class="dot dot-yellow"></div>
+                        <div class="dot dot-green"></div>
+                        <span class="card-file">portfolio.ts</span>
+                    </div>
+                    <div class="code-line">
+                        <span class="line-num">1</span
+                        ><span
+                            ><span class="line-kw">interface</span>
+                            <span class="line-fn">Developer</span> {</span
+                        >
+                    </div>
+                    <div class="code-line">
+                        <span class="line-num">2</span
+                        ><span
+                            >&nbsp;&nbsp;<span class="line-prop">name</span>:
+                            <span class="line-kw">string</span>;</span
+                        >
+                    </div>
+                    <div class="code-line">
+                        <span class="line-num">3</span
+                        ><span
+                            >&nbsp;&nbsp;<span class="line-prop">role</span>:
+                            <span class="line-kw">string</span>;</span
+                        >
+                    </div>
+                    <div class="code-line">
+                        <span class="line-num">4</span
+                        ><span
+                            >&nbsp;&nbsp;<span class="line-prop">skills</span>:
+                            <span class="line-kw">string</span>[];</span
+                        >
+                    </div>
+                    <div class="code-line">
+                        <span class="line-num">5</span><span>}</span>
+                    </div>
+                    <div class="code-line">
+                        <span class="line-num">6</span><span></span>
+                    </div>
+                    <div class="code-line">
+                        <span class="line-num">7</span
+                        ><span
+                            ><span class="line-kw">const</span>
+                            <span class="line-var">vinz</span>:
+                            <span class="line-fn">Developer</span> = {</span
+                        >
+                    </div>
+                    <div class="code-line">
+                        <span class="line-num">8</span
+                        ><span
+                            >&nbsp;&nbsp;<span class="line-prop">name</span>:
+                            <span class="line-str">"Mark Vincent"</span>,</span
+                        >
+                    </div>
+                    <div class="code-line">
+                        <span class="line-num">9</span
+                        ><span
+                            >&nbsp;&nbsp;<span class="line-prop">role</span>:
+                            <span class="line-str">"Full-Stack Dev"</span>,</span
+                        >
+                    </div>
+                    <div class="code-line">
+                        <span class="line-num">10</span
+                        ><span
+                            >&nbsp;&nbsp;<span class="line-prop">skills</span>:
+                            [</span
+                        >
+                    </div>
+                    <div class="code-line">
+                        <span class="line-num">11</span
+                        ><span
+                            >&nbsp;&nbsp;&nbsp;&nbsp;<span class="line-str"
+                                >"HTML"</span
+                            >, <span class="line-str">"CSS"</span>,</span
+                        >
+                    </div>
+                    <div class="code-line">
+                        <span class="line-num">12</span
+                        ><span
+                            >&nbsp;&nbsp;&nbsp;&nbsp;<span class="line-str"
+                                >"Javascript"</span
+                            >, <span class="line-str">"UI/UX"</span></span
+                        >
+                    </div>
+                    <div class="code-line">
+                        <span class="line-num">13</span><span>&nbsp;&nbsp;],</span>
+                    </div>
+                    <div class="code-line">
+                        <span class="line-num">14</span
+                        ><span
+                            >&nbsp;&nbsp;<span class="line-comment"
+                                >// available: true ✓</span
+                            ></span
+                        >
+                    </div>
+                    <div class="code-line">
+                        <span class="line-num">15</span><span>};</span>
+                    </div>
+                    <div class="hero-card-footer">
+                        <div class="status-dot"></div>
+                        TypeScript · No errors · Ready
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about">
+        <div class="about-visual reveal">
+            <div class="about-img-wrap">
+                <div class="about-img-box">
+                    <span class="about-initials">MVB</span>
+                </div>
+                <div class="about-frame"></div>
+                <div class="about-tag">
+                    <span>1+</span>
+                    Self-taught Practice
+                </div>
+            </div>
+        </div>
+        <div class="about-content">
+            <div class="section-tag reveal">About Me</div>
+            <h2 class="section-title reveal reveal-delay-1">
+                The developer<br />behind the code:
+            </h2>
+            <p class="about-text reveal reveal-delay-2">
+                Hey, I'm <strong>Mark Vincent C. Briagas</strong> — a passionate
+                future full-stack developer based in the Philippines. I specialize in
+                building modern web applications that are
+                <strong>fast, accessible, and beautifully designed</strong>.
+            </p>
+            <p class="about-text reveal reveal-delay-2">
+                With a background in information technology and a deep love for clean
+                code, I thrive at the intersection of
+                <strong>design and engineering</strong>. I believe that great
+                software is not just functional — it should be a pleasure to use and
+                maintain.
+            </p>
+
+            <div class="about-interests reveal reveal-delay-3">
+                <span class="interest-tag"># Web Performance</span>
+                <span class="interest-tag"># Open Source</span>
+                <span class="interest-tag"># Developer Tools</span>
+                <span class="interest-tag"># UI/UX Design</span>
+                <span class="interest-tag"># Database</span>
+            </div>
+            <div style="margin-top: 2rem" class="reveal reveal-delay-3">
+                <a href="#contact" class="btn-primary">Work Together →</a>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects">
+        <div class="projects-header">
+            <div class="section-tag reveal">Future Work</div>
+            <h2 class="section-title reveal reveal-delay-1">Projects for future works</h2>
+            <p class="section-subtitle reveal reveal-delay-2">
+                A selection of real-world applications showcasing the technical range
+                — from APIs to full-stack platforms.
+            </p>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card reveal">
+                <div class="project-thumb">
+                    <div class="project-thumb-grid"></div>
+                    <div class="project-thumb-inner">
+                        <span class="project-thumb-icon"></span>
+                        <span>devflow.app</span>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-stack">
+                        <span class="stack-badge">Next.js</span>
+                        <span class="stack-badge">PostgreSQL</span>
+                        <span class="stack-badge">Prisma</span>
+                        <span class="stack-badge">tRPC</span>
+                    </div>
+                    <h3 class="project-title">DevFlow — Dev Workflow Manager</h3>
+                    <p class="project-desc">
+                        A comprehensive project management tool built for
+                        developers. Features GitHub integration, sprint planning,
+                        real-time collaboration, and automated deployment pipelines.
+                    </p>
+                    <div class="project-links">
+                        <a href="#" class="proj-link">
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                            >
+                                <path
+                                    d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"
+                                />
+                                <polyline points="15 3 21 3 21 9" />
+                                <line x1="10" y1="14" x2="21" y2="3" />
+                            </svg>
+                            Live Demo
+                        </a>
+                        <a href="#" class="proj-link">
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                            >
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                                />
+                            </svg>
+                            Repository
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card reveal reveal-delay-1">
+                <div class="project-thumb">
+                    <div class="project-thumb-grid"></div>
+                    <div class="project-thumb-inner">
+                        <span class="project-thumb-icon"></span>
+                        <span>authkit.dev</span>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-stack">
+                        <span class="stack-badge">Node.js</span>
+                        <span class="stack-badge">JWT</span>
+                        <span class="stack-badge">Redis</span>
+                        <span class="stack-badge">TypeScript</span>
+                    </div>
+                    <h3 class="project-title">AuthKit — Auth Microservice</h3>
+                    <p class="project-desc">
+                        A production-ready authentication microservice with OAuth2,
+                        JWT refresh tokens, rate limiting, and a drop-in SDK for
+                        Node.js applications.
+                    </p>
+                    <div class="project-links">
+                        <a href="#" class="proj-link">
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                            >
+                                <path
+                                    d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"
+                                />
+                                <polyline points="15 3 21 3 21 9" />
+                                <line x1="10" y1="14" x2="21" y2="3" />
+                            </svg>
+                            Live Demo
+                        </a>
+                        <a href="#" class="proj-link">
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                            >
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                                />
+                            </svg>
+                            Repository
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card reveal reveal-delay-2">
+                <div class="project-thumb">
+                    <div class="project-thumb-grid"></div>
+                    <div class="project-thumb-inner">
+                        <span class="project-thumb-icon"></span>
+                        <span>analytiq.io</span>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-stack">
+                        <span class="stack-badge">Python</span>
+                        <span class="stack-badge">FastAPI</span>
+                        <span class="stack-badge">React</span>
+                        <span class="stack-badge">Recharts</span>
+                    </div>
+                    <h3 class="project-title">
+                        Analytiq — Web Analytics Dashboard
+                    </h3>
+                    <p class="project-desc">
+                        A privacy-first web analytics platform. Tracks page views,
+                        user journeys, and conversions with beautiful real-time
+                        dashboards and no cookies.
+                    </p>
+                    <div class="project-links">
+                        <a href="#" class="proj-link">
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                            >
+                                <path
+                                    d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"
+                                />
+                                <polyline points="15 3 21 3 21 9" />
+                                <line x1="10" y1="14" x2="21" y2="3" />
+                            </svg>
+                            Live Demo
+                        </a>
+                        <a href="#" class="proj-link">
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                            >
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                                />
+                            </svg>
+                            Repository
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card reveal">
+                <div class="project-thumb">
+                    <div class="project-thumb-grid"></div>
+                    <div class="project-thumb-inner">
+                        <span class="project-thumb-icon"></span>
+                        <span>clibot.sh</span>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-stack">
+                        <span class="stack-badge">Python</span>
+                        <span class="stack-badge">OpenAI</span>
+                        <span class="stack-badge">Click</span>
+                        <span class="stack-badge">SQLite</span>
+                    </div>
+                    <h3 class="project-title">CLIBot — Terminal AI Assistant</h3>
+                    <p class="project-desc">
+                        An interactive terminal-based AI assistant for developers.
+                        Supports code explanation, debugging, git commit generation,
+                        and natural language shell commands.
+                    </p>
+                    <div class="project-links">
+                        <a href="#" class="proj-link">
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                            >
+                                <path
+                                    d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"
+                                />
+                                <polyline points="15 3 21 3 21 9" />
+                                <line x1="10" y1="14" x2="21" y2="3" />
+                            </svg>
+                            Live Demo
+                        </a>
+                        <a href="#" class="proj-link">
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                            >
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                                />
+                            </svg>
+                            Repository
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card reveal reveal-delay-1">
+                <div class="project-thumb">
+                    <div class="project-thumb-grid"></div>
+                    <div class="project-thumb-inner">
+                        <span class="project-thumb-icon"></span>
+                        <span>uikit.css</span>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-stack">
+                        <span class="stack-badge">CSS</span>
+                        <span class="stack-badge">PostCSS</span>
+                        <span class="stack-badge">Storybook</span>
+                    </div>
+                    <h3 class="project-title">VinzUI — Component Library</h3>
+                    <p class="project-desc">
+                        A lightweight, framework-agnostic UI component library
+                        focused on accessibility and minimal bundle size. Includes
+                        40+ components with full dark mode support.
+                    </p>
+                    <div class="project-links">
+                        <a href="#" class="proj-link">
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                            >
+                                <path
+                                    d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"
+                                />
+                                <polyline points="15 3 21 3 21 9" />
+                                <line x1="10" y1="14" x2="21" y2="3" />
+                            </svg>
+                            Live Demo
+                        </a>
+                        <a href="#" class="proj-link">
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                            >
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                                />
+                            </svg>
+                            Repository
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card reveal reveal-delay-2">
+                <div class="project-thumb">
+                    <div class="project-thumb-grid"></div>
+                    <div class="project-thumb-inner">
+                        <span class="project-thumb-icon"></span>
+                        <span>srchly.app</span>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-stack">
+                        <span class="stack-badge">Rust</span>
+                        <span class="stack-badge">WASM</span>
+                        <span class="stack-badge">TypeScript</span>
+                    </div>
+                    <h3 class="project-title">Srchly — In-Browser Search Engine</h3>
+                    <p class="project-desc">
+                        A blazing-fast client-side full-text search engine built
+                        with Rust and compiled to WebAssembly. Zero server required
+                        — indexes and searches entirely in the browser.
+                    </p>
+                    <div class="project-links">
+                        <a href="#" class="proj-link">
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                            >
+                                <path
+                                    d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"
+                                />
+                                <polyline points="15 3 21 3 21 9" />
+                                <line x1="10" y1="14" x2="21" y2="3" />
+                            </svg>
+                            Live Demo
+                        </a>
+                        <a href="#" class="proj-link">
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                            >
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                                />
+                            </svg>
+                            Repository
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills">
+        <div class="section-tag reveal">Technical Arsenal</div>
+        <h2 class="section-title reveal reveal-delay-1">Skills & Expertise</h2>
+        <p class="section-subtitle reveal reveal-delay-2">
+            Technologies I work with daily, combined with the soft skills that make
+            collaboration effective.
+        </p>
+        <div class="skills-grid">
+            <div class="skill-category reveal">
+                <h3 class="skill-cat-title">
+                    <span class="skill-cat-icon">
+                        <img src="/assets/bolt.svg" alt="">
+                    </span> Frontend
+                </h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">JavaScript</span
+                        ><span class="skill-pct">50%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="50"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">React</span
+                        ><span class="skill-pct">25%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="25"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">CSS / Animations</span
+                        ><span class="skill-pct">78%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="78"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Vue.js</span
+                        ><span class="skill-pct">0%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="0"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category reveal reveal-delay-1">
+                <h3 class="skill-cat-title">
+                    <span class="skill-cat-icon">
+                        <img src="/assets/monitor-sun.svg" alt="">
+                    </span> Backend
+                </h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Node.js / Express</span
+                        ><span class="skill-pct">0%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="0"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Python / FastAPI</span
+                        ><span class="skill-pct">28%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="28"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">PostgreSQL / MongoDB</span
+                        ><span class="skill-pct">0%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="0"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Redis / Caching</span
+                        ><span class="skill-pct">25%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="25"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category reveal reveal-delay-2">
+                <h3 class="skill-cat-title">
+                    <span class="skill-cat-icon">
+                        <img src="/assets/code-window.svg" alt="">
+                    </span> DevOps & Tools
+                </h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Git / GitHub Actions</span
+                        ><span class="skill-pct">65%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="65"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Docker / Containers</span
+                        ><span class="skill-pct">50%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="50"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">AWS / Vercel / Fly.io</span
+                        ><span class="skill-pct">0%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="0"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Linux / Shell</span
+                        ><span class="skill-pct">0%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="0"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category reveal" style="grid-column: 1 / -1">
+                <h3 class="skill-cat-title">
+                    <span class="skill-cat-icon"></span> Soft Skills
+                </h3>
+                <div class="soft-skills">
+                    <div class="soft-skill-item">
+                        <span></span> Problem Solving
+                    </div>
+                    <div class="soft-skill-item">
+                        <span></span> Team Collaboration
+                    </div>
+                    <div class="soft-skill-item">
+                        <span></span> Agile / Scrum</div>
+                    <div class="soft-skill-item">
+                        <span></span> Attention to Detail
+                    </div>
+                    <div class="soft-skill-item">
+                        <span></span> Continuous Learning
+                    </div>
+                    <div class="soft-skill-item">
+                        <span></span> Clear Communication
+                    </div>
+                    <div class="soft-skill-item">
+                        <span></span> Time Management
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- ===== BLOG ===== -->
+    <section id="blog">
+        <div class="section-tag reveal">Technical Writing</div>
+        <h2 class="section-title reveal reveal-delay-1">Thoughts & Insights</h2>
+        <p class="section-subtitle reveal reveal-delay-2">
+            I write about web development, performance, and
+            the craft of building software.
+        </p>
+        <div class="blog-grid">
+            <a href="#" class="blog-card reveal">
+                <div class="blog-meta">
+                    <span class="blog-category">Quality</span>
+                    <span>Jan 28, 2026</span>
+                </div>
+                <h3 class="blog-title">
+                    The importance of Clean Code
+                </h3>
+                <p class="blog-excerpt">
+                    Clean and readable code makes software easier to maintain, debug, and improve over time.
+                </p>
+                <div class="blog-read-time"> 8 min read</div>
+            </a>
+            <a href="#" class="blog-card reveal reveal-delay-1">
+                <div class="blog-meta">
+                    <span class="blog-category">Performance</span>
+                    <span>Jan 10, 2026</span>
+                </div>
+                <h3 class="blog-title">
+                    Why User Experience Matters
+                </h3>
+                <p class="blog-excerpt">
+                    A successful application is not just functional but also intuitive and enjoyable for users.
+                </p>
+                <div class="blog-read-time"> 12 min read</div>
+            </a>
+            <a href="#" class="blog-card reveal reveal-delay-2">
+                <div class="blog-meta">
+                    <span class="blog-category">DevOps</span>
+                    <span>Dec 5, 2024</span>
+                </div>
+                <h3 class="blog-title">
+                    Docker in 2026: The Developer's Survival Guide
+                </h3>
+                <p class="blog-excerpt">
+                    Everything you actually need to know about containerizing your
+                    app — from multi-stage builds to production-ready compose files.
+                </p>
+                <div class="blog-read-time"> 10 min read</div>
+            </a>
+            <a href="#" class="blog-card reveal">
+                <div class="blog-meta">
+                    <span class="blog-category">Open Source</span>
+                    <span>Nov 18, 2025</span>
+                </div>
+                <h3 class="blog-title">
+                    My First Open Source Contribution: Lessons Learned
+                </h3>
+                <p class="blog-excerpt">
+                    A candid walkthrough of contributing to a major OSS project —
+                    from finding the right issue to getting your PR merged.
+                </p>
+                <div class="blog-read-time"> 6 min read</div>
+            </a>
+            <a href="#" class="blog-card reveal reveal-delay-1">
+                <div class="blog-meta">
+                    <span class="blog-category">CSS</span>
+                    <span>Oct 30, 2026</span>
+                </div>
+                <h3 class="blog-title">
+                    CSS Container Queries Are a Game Changer — Here's Why
+                </h3>
+                <p class="blog-excerpt">
+                    Container queries finally solve the component-level
+                    responsiveness problem. Here's how to adopt them today with a
+                    real-world example.
+                </p>
+                <div class="blog-read-time"> 7 min read</div>
+            </a>
+            <a href="#" class="blog-card reveal reveal-delay-2">
+                <div class="blog-meta">
+                    <span class="blog-category">Planning</span>
+                    <span>Oct 12, 2026</span>
+                </div>
+                <h3 class="blog-title">
+                    From Idea to Application
+                </h3>
+                <p class="blog-excerpt">
+                    Building software starts with an idea and becomes powerful through planning, design, coding, and iteration.
+                </p>
+                <div class="blog-read-time"> 15 min read</div>
+            </a>
+        </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact">
+        <div class="contact-info">
+            <div class="section-tag reveal">Get In Touch</div>
+            <h2 class="section-title reveal reveal-delay-1">
+                Let's Build<br />Something Great
+            </h2>
+            <p class="section-subtitle reveal reveal-delay-2">
+                Whether you have a project in mind, want to collaborate, or just
+                want to say hi — my inbox is always open.
+            </p>
+            <div class="contact-detail reveal reveal-delay-2">
+                <div class="contact-icon">
+                    <img src="/assets/envelope-dot.svg" alt="">
+                </div>
+                <div>
+                    <div
+                        style="
+                            font-size: 0.8rem;
+                            color: var(--gray-dim);
+                            font-family: var(--font-mono);
+                            margin-bottom: 0.2rem;
+                        "
+                    >
+                        Email
+                    </div>
+                    <a
+                        href="/cdn-cgi/l/email-protection#355d5059595a75435c5b4f535a595c5a1b515043"
+                        ><span
+                            class="__cf_email__"
+                            data-cfemail="9af2fff6f6f5daecf3f4e0fcf5f6f3f5b4feffec"
+                            >[email&#160;protected]</span
+                        ></a
+                    >
+                </div>
+            </div>
+            <div class="contact-detail reveal reveal-delay-2">
+                <div class="contact-icon">
+                    <img src="/assets/location.svg" alt="">
+                </div>
+                <div>
+                    <div
+                        style="
+                            font-size: 0.8rem;
+                            color: var(--gray-dim);
+                            font-family: var(--font-mono);
+                            margin-bottom: 0.2rem;
+                        "
+                    >
+                        Location
+                    </div>
+                    <span style="color: var(--white-dim)"
+                        >Philippines 🇵🇭 · Open to Remote</span
+                    >
+                </div>
+            </div>
+            <div class="contact-detail reveal reveal-delay-3">
+                <div class="contact-icon">
+                    <img src="/assets/time-check.svg" alt="">
+                </div>
+                <div>
+                    <div
+                        style="
+                            font-size: 0.8rem;
+                            color: var(--gray-dim);
+                            font-family: var(--font-mono);
+                            margin-bottom: 0.2rem;
+                        "
+                    >
+                        Response Time
+                    </div>
+                    <span style="color: var(--white-dim)"
+                        >Usually within 24 hours</span
+                    >
+                </div>
+            </div>
+            <div class="socials reveal reveal-delay-3">
+                <a href="#" class="social-link" title="GitHub">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                        />
+                    </svg>
+                </a>
+                <a href="#" class="social-link" title="LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"
+                        />
+                        <circle cx="4" cy="4" r="2" />
+                    </svg>
+                </a>
+                <a href="#" class="social-link" title="Twitter/X">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                        />
+                    </svg>
+                </a>
+                <a href="#" class="social-link" title="Dev.to">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M7.42 10.05c-.18-.16-.46-.23-.84-.23H6l.02 2.44.04 2.45.56-.02c.41 0 .63-.07.83-.26.24-.24.26-.36.26-2.2 0-1.91-.02-1.96-.29-2.18zM0 4.94v14.12h24V4.94H0zM8.56 15.3c-.44.58-1.06.77-2.53.77H4.71V8.53h1.4c1.67 0 2.16.18 2.6.9.27.43.29.6.32 2.57.05 2.23-.02 2.73-.47 3.3zm5.09-5.47h-2.47v1.77h1.52v1.28l-.72.04-.75.03v1.77l1.22.03 1.2.04v1.28h-1.6c-1.53 0-1.6-.01-1.87-.3l-.3-.28v-3.16c0-3.02.01-3.18.25-3.48.23-.31.25-.31 1.88-.31h1.64v1.3zm4.68 5.45c-.17.43-.64.79-1 .79-.18 0-.45-.15-.67-.39-.32-.32-.45-.63-.82-2.08l-.9-3.39-.45-1.67h.76c.4 0 .75.02.75.05 0 .06 1.16 4.54 1.26 4.83.04.15.32-.7.73-2.3l.66-2.52.74-.04c.4-.02.73 0 .73.04 0 .14-1.67 6.38-1.8 6.68z"
+                        />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="contact-form reveal reveal-delay-2">
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label">Name</label>
+                    <input
+                        type="text"
+                        class="form-input"
+                        placeholder="Your name"
+                        id="formName"
+                    />
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Email</label>
+                    <input
+                        type="email"
+                        class="form-input"
+                        placeholder="you@example.com"
+                        id="formEmail"
+                    />
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Subject</label>
+                <input
+                    type="text"
+                    class="form-input"
+                    placeholder="Project inquiry, collaboration..."
+                    id="formSubject"
+                />
+            </div>
+            <div class="form-group">
+                <label class="form-label">Message</label>
+                <textarea
+                    class="form-textarea"
+                    placeholder="Tell me about your project or idea..."
+                    id="formMessage"
+                ></textarea>
+            </div>
+            <button class="form-submit" id="formSubmit">Send Message →</button>
+            <div class="form-success" id="formSuccess">
+                <div style="font-size: 2rem; margin-bottom: 0.75rem">✓</div>
+                Message sent! I'll get back to you soon.
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="footer-brand">Vinz<span>folio</span></div>
+        <div class="footer-copy">
+            Built by Mark Vincent Briagas · © 2026
+        </div>
+        <a href="#home" class="footer-back">↑ Back to top</a>
+    </footer>
+
+    <script
+        data-cfasync="false"
+        src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    ></script>
+
+    <!-- ===== AI CHAT WIDGET ===== -->
+    <button class="chat-toggle" id="chatToggle" aria-label="Open AI Chat">
+        <span class="chat-toggle-icon">
+            <img src="assets/comment.svg" alt="">
+        </span>
+        <span class="chat-badge" id="chatBadge">1</span>
+    </button>
+
+    <div
+        class="chat-window"
+        id="chatWindow"
+        role="dialog"
+        aria-label="VinzBot AI Chat"
+    >
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="chat-header-avatar">VB</div>
+            <div class="chat-header-info">
+                <div class="chat-header-name">VinzBot</div>
+                <div class="chat-header-status">
+                    <div class="chat-status-dot"></div>
+                    AI Assistant · Always online
+                </div>
+            </div>
+            <div class="chat-header-actions">
+                <button class="chat-action-btn" id="chatClose" title="Close">
+                    <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2.5"
+                    >
+                        <path d="M18 6L6 18M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Suggested Questions -->
+        <div class="chat-suggestions" id="chatSuggestions">
+            <button class="chat-suggestion" data-q="What projects has Mark built?">
+                 Projects
+            </button>
+            <button
+                class="chat-suggestion"
+                data-q="What are Mark's technical skills?"
+            >
+                 Skills
+            </button>
+            <button
+                class="chat-suggestion"
+                data-q="How can I hire or contact Mark?"
+            >
+                 Contact
+            </button>
+            <button
+                class="chat-suggestion"
+                data-q="Is Mark available for freelance work?"
+            >
+                🟢 Availability
+            </button>
+        </div>
+
+        <!-- Messages -->
+        <div class="chat-messages" id="chatMessages"></div>
+
+        <!-- Input -->
+        <div class="chat-input-area">
+            <div class="chat-input-wrap">
+                <textarea
+                    class="chat-input"
+                    id="chatInput"
+                    placeholder="Ask me anything about Mark..."
+                    rows="1"
+                    autocomplete="off"
+                ></textarea>
+            </div>
+            <button class="chat-send" id="chatSend" title="Send message">
+                <svg viewBox="0 0 24 24">
+                    <line x1="22" y1="2" x2="11" y2="13" />
+                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+            </button>
+        </div>
+        <div class="chat-footer-note">
+            <span> · Vinzfolio © 2026</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    </head>
+</body>
+
+</html>
